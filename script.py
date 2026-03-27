@@ -3,8 +3,8 @@ from openpyxl import load_workbook
 from openpyxl.drawing.image import Image
 
 caminho_arquivo = "planilha.xlsx"
-nome_da_aba = "COMPARTILHAR"
-pasta_imagens = "evidencias/compartilhados"
+nome_da_aba = "nome-da-aba"
+pasta_imagens = "pasta-imagens"
 coluna_insercao = "B"
 altura_celula = 500
 
